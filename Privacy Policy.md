@@ -5,7 +5,7 @@ Effective Date: 06/06/2024
 This privacy policy outlines how Xin List collects, uses, and protects any information provided by users. Please read this policy carefully.
 
 ## Information Collection:
-- Xin list does not collect any personal information, including but not limited to names, email addresses, or location data.
+- Xin List does not collect any personal information, including but not limited to names, email addresses, or location data.
 - We do not use cookies or tracking mechanisms.
 
 ## Data Storage:
